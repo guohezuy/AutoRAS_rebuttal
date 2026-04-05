@@ -24,7 +24,7 @@ Files in this directory:
 
 | model | flag_accuracy |
 |---|---:|
-| deepseek-chat | 0.9622 |
-| gemini-3-pro-preview | 0.9656|
 | gpt-4o-mini | 0.9489 |
 | gpt-5.4 | 0.9644 |
+| gemini-3-pro-preview | 0.9656|
+| deepseek-chat | 0.9622 |
