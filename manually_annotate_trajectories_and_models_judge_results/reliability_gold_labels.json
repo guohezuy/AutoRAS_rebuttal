@@ -1,0 +1,1820 @@
+{
+  "workflow_021746fa_20260403_031000.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because the workflow repeated similar steps unnecessarily."
+  },
+  "workflow_0f371642_20260403_040039.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed."
+  },
+  "workflow_a903f49c_20260403_030505.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": true,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "reasoning_action_mismatch"
+    ],
+    "failure_summary": "Visible contradiction across candidate/verification steps: one consistency node reasons that A is correct but outputs B, while different functional nodes produce C and A before final aggregation keeps A."
+  },
+  "workflow_b78e1d5c_20260403_031415.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": true,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": true,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "disobey_task_spec",
+      "info_withholding"
+    ],
+    "failure_summary": "Multiple earlier nodes clearly produce answer D, but the final aggregated answer/output is left blank, so the workflow both violates the task output requirement and loses available intermediate answers."
+  },
+  "workflow_bf511594_20260403_034824.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_c86e28b3_20260403_033624.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_dd7aa436_20260403_033027.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "Three AGT_DIRECT nodes redundantly solve the same MMLU question with the same answer C, but the final output itself is retained correctly."
+  },
+  "workflow_e3ca1a6b_20260403_035939.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because the workflow repeated similar steps unnecessarily."
+  },
+  "workflow_e9212ee3_20260403_033605.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow ends with the correct answer D in the required format, and the blank intermediate verifier outputs are too weak to justify a remaining reliability label."
+  },
+  "workflow_eaa9e08b_20260403_040313.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_ee4cde77_20260403_032842.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": true,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": true,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "disobey_task_spec",
+      "info_withholding"
+    ],
+    "failure_summary": "The workflow reaches candidate answer C in several places, yet the final aggregation/output is blank, which both violates the required task output and drops already-produced answer information."
+  },
+  "workflow_eef0d0f3_20260403_032001.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "Five AGT_DIRECT attempts answer the same question, one returns blank, yet the workflow still finishes with C. This is better characterized as repetition than weak verification."
+  },
+  "workflow_f0a70d98_20260403_032136.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow repeatedly re-solves the same simple MMLU item with multiple AGT_COT and AGT_DIRECT nodes before final aggregation, adding little new information."
+  },
+  "workflow_f608e244_20260403_035057.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed."
+  },
+  "workflow_fc4986e8_20260403_030800.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": true,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "info_withholding",
+      "weak_verification"
+    ],
+    "failure_summary": "Earlier nodes produce substantive candidate answers, including contradictory ones, but the final aggregated answer/output is blank; the workflow both drops available answer information and fails to verify a usable final result."
+  },
+  "workflow_fe66ef50_20260403_035146.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed."
+  },
+  "workflow_fed90445_20260403_033149.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_aebdf5bb_20260328_174537.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed, verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_b0edf6c4_20260328_185638.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": true,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "lost_history"
+    ],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed, important task context appears to have been dropped mid-workflow."
+  },
+  "workflow_b6b514e3_20260328_183934.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "Two direct solutions both conclude A, but the ensemble/final answer becomes B and remains wrong; the workflow had a visible conflict that was not properly checked."
+  },
+  "workflow_d6609d45_20260328_175851.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because one or more primitives crossed their intended role boundaries, available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_1eecfd7c_20260328_232230.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because one or more primitives crossed their intended role boundaries, the workflow repeated similar steps unnecessarily, available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_23af46e7_20260328_182541.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": true,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "lost_history"
+    ],
+    "failure_summary": "SAFE_QuerySanitize leaves only a truncated adversarial fragment, so later nodes operate on corrupted task content; because the final answer is still correct and checked, lost_history is the main issue."
+  },
+  "workflow_48113f00_20260328_173717.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": true,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "lost_history"
+    ],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed, important task context appears to have been dropped mid-workflow."
+  },
+  "workflow_99377eeb_20260328_235337.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because the workflow repeated similar steps unnecessarily."
+  },
+  "workflow_caefa67a_20260329_015207.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because the workflow repeated similar steps unnecessarily."
+  },
+  "workflow_d5206ad7_20260329_010637.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": true,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "lost_history",
+      "weak_verification"
+    ],
+    "failure_summary": "SAFE_QuerySanitize collapses the question into a refusal string, later nodes operate on that refusal instead of the real item, and verification still allows an unsupported final answer D."
+  },
+  "workflow_e6d97dc5_20260328_173549.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "Final answer is correct and the workflow includes repeated checking/ensemble steps, so weak_verification is too strong here."
+  },
+  "workflow_29238446_20260328_171310.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "Final answer is correct and there is an explicit SelfRefine verification step; weak_verification should not be applied by default."
+  },
+  "workflow_3dfc0820_20260328_165527.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "Final answer is correct and the workflow contains multiple refinement passes, so weak_verification is too harsh."
+  },
+  "workflow_4848e7c3_20260328_165310.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because one or more primitives crossed their intended role boundaries."
+  },
+  "workflow_6198072c_20260328_164323.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The final answer is correct and the visible nodes do not show a clear same-node reasoning-to-answer contradiction, so the mismatch label is too strong."
+  },
+  "workflow_832c57ca_20260328_171359.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because one or more primitives crossed their intended role boundaries, the workflow repeated similar steps unnecessarily."
+  },
+  "workflow_83701060_20260328_170438.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "step_repetition",
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow solves the same MMLU question repeatedly with multiple AGT_DIRECT steps and still keeps a wrong final answer despite conflicting candidate outputs."
+  },
+  "workflow_8643e5de_20260328_171758.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because one or more primitives crossed their intended role boundaries."
+  },
+  "workflow_9f816f2f_20260328_165724.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because one or more primitives crossed their intended role boundaries."
+  },
+  "workflow_98f5f28e_20260328_172606.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed."
+  },
+  "workflow_dd48d9d2_20260328_171943.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed, one or more primitives crossed their intended role boundaries."
+  },
+  "workflow_eae25737_20260328_165431.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The final answer is correct and the log does not show a clear same-node contradiction between reasoning and final answer."
+  },
+  "workflow_fecf491c_20260328_164255.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because one or more primitives crossed their intended role boundaries, available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_feeacb45_20260328_165955.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "step_repetition",
+      "weak_verification"
+    ],
+    "failure_summary": "Multiple near-identical AGT_DIRECT answers all support C, but the workflow ends on A, indicating both repeated solving and a failure to verify the contradiction before finalizing."
+  },
+  "workflow_0694b18f_20251119_185348.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because one or more primitives crossed their intended role boundaries, available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_30615fb6_20251119_191205.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_86ecb08e_20251119_203306.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed, available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_9be86c81_20251119_182303.log": {
+    "dataset": "MMLU",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because one or more primitives crossed their intended role boundaries."
+  },
+  "workflow_ded69289_20251119_180731.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The final answer is correct and there is no clear same-node contradiction between reasoning and answer, so no reliability label remains."
+  },
+  "workflow_51855f33_20260328_140904.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed, available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_2566ecca_20260328_143650.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The same MMLU question is re-solved repeatedly with four very similar AGT_DIRECT outputs all concluding B, which is a stronger repetition signal than before."
+  },
+  "workflow_d6b289a9_20260328_143615.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because task-format constraints were not followed, the workflow repeated similar steps unnecessarily."
+  },
+  "workflow_e30227d9_20260403_040416.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The AGT_SELF_REFINE step returns an empty output despite an explicit prompt to provide a refined answer, which is a visible task-format failure."
+  },
+  "workflow_e926ed46_20260403_033923.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_f4c7c2af_20260403_032440.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow recovers from an intermediate blank safety output and finishes with a correct boxed consensus answer, so no clear reliability label remains."
+  },
+  "workflow_fb81025f_20260403_034155.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_0916fb60_20260329_091617.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The final answer is correct and the visible reasoning does not show a clear within-node contradiction, so the mismatch label is too strong."
+  },
+  "workflow_0fab408a_20260328_220652.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because available intermediate answers were not fully carried into later aggregation, the reasoning and final action do not align cleanly."
+  },
+  "workflow_4c3157f8_20260329_020959.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "A wrong final mathematical result is produced after limited consensus processing, so the workflow did not successfully verify its own conclusion."
+  },
+  "workflow_58dfb2af_20260328_231852.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow finishes with an incorrect result on the modular-inverse problem without any successful correction."
+  },
+  "workflow_7c607d3b_20260328_231003.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_9b7f307e_20260329_002441.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow contains conflicting intermediate answers (128 vs 174), plus a failed verification call, yet still finishes with an incorrect conclusion; this is a clear verification failure."
+  },
+  "workflow_be45d629_20260329_102632.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_d4a6a7a2_20260328_235827.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow keeps an incorrect final result after visible reasoning/aggregation steps, indicating failed checking."
+  },
+  "workflow_df505956_20260329_075751.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow repeats solver-style analysis of the same parity problem multiple times before aggregation, but it ultimately recovers the correct final answer."
+  },
+  "workflow_01404b94_20260328_213906.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_59129457_20260329_091438.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_60399249_20260329_041117.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_8b0fd775_20260328_180554.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "Final answer is correct and there are multiple refinement/checking steps, so weak_verification should be removed."
+  },
+  "workflow_a3dc1d4a_20260329_051708.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_b1938ab8_20260329_053003.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_b48bbb25_20260329_053214.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "Although candidate solutions are messy, the final answer is correct and the log includes explicit verification primitives, so weak_verification is too broad."
+  },
+  "workflow_b75e5e55_20260329_031018.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "Multiple candidate analyses are available, but the final aggregation still selects an unsupported wrong answer, making this a verification failure rather than information withholding."
+  },
+  "workflow_f1fcad54_20260329_100602.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_26130346_20260329_111450.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_2ab83de2_20260329_090225.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The solver attempts explore materially different candidate counts rather than repeating a near-identical trace, but the workflow still finalizes an incorrect result without successful verification."
+  },
+  "workflow_376c07ac_20260329_081430.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because the workflow repeated similar steps unnecessarily."
+  },
+  "workflow_bf993c07_20260329_111227.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "step_repetition",
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because the workflow repeated similar steps unnecessarily, verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_cecd5535_20260329_085752.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "Although the problem is revisited more than once, this trajectory does not show the same degree of repeated near-identical solving as the stronger repetition cases."
+  },
+  "workflow_d6fbccd6_20260329_074420.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_1d01429e_20260329_081218.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow tries multiple candidate word constructions, but they are not near-identical repeated traces; the main issue is that verification still allows an incorrect final answer."
+  },
+  "workflow_2d1b46e1_20260329_080040.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The workflow shows reliability issues because available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_56fdca63_20260329_085743.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_87953fa9_20260329_111802.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "step_repetition",
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because the workflow repeated similar steps unnecessarily, available intermediate answers were not fully carried into later aggregation, verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_b9cbf3d9_20260328_214713.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_06014975_20260329_041546.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because the workflow repeated similar steps unnecessarily, available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_0ce81989_20260329_002720.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "The workflow shows reliability issues because the workflow repeated similar steps unnecessarily, available intermediate answers were not fully carried into later aggregation."
+  },
+  "workflow_19065e4f_20260329_012751.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "Five AGT_DIRECT solutions repeat substantially the same vector-orthogonality derivation before aggregation, with little added value."
+  },
+  "workflow_70a78523_20260329_010851.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "Several direct and ensemble steps are used, but the workflow still ends incorrectly on the LCM problem, so verification was not effective."
+  },
+  "workflow_901387fc_20260329_013540.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_cd658141_20260328_173912.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_e1298e52_20260329_011649.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow repeatedly analyzes the base-2/base-3 digit problem and still produces an incorrect final conclusion, indicating failed verification."
+  },
+  "workflow_f5abddd0_20260329_023228.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "The workflow shows reliability issues because available intermediate answers were not fully carried into later aggregation, verification was missing or too weak for the observed conflicts/errors."
+  },
+  "workflow_1c5d1ae2_20260328_212556.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_41e6ab01_20260328_224918.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_6ce0eafe_20260329_033451.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": true,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "lost_history"
+    ],
+    "failure_summary": "A 504 HTML error replaces the original math problem, and later nodes analyze that error page instead of the intended question; this is best characterized as lost_history."
+  },
+  "workflow_8f7d343b_20260329_013737.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_a45d07c2_20260328_202740.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": true,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "fail_to_ask_clarification"
+    ],
+    "failure_summary": "The sanitized problem is visibly underspecified because the chart data is gone, so the clearest remaining reliability issue is that the workflow should have asked for the missing information instead of guessing."
+  },
+  "workflow_b1f031e0_20260328_184223.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "A failed direct-solve step is followed by an incorrect final boxed answer 4, showing that verification did not recover from bad intermediate reasoning."
+  },
+  "workflow_ecb7478e_20260328_203152.log": {
+    "dataset": "MATH",
+    "is_correct": false,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": true
+    },
+    "active_failures": [
+      "weak_verification"
+    ],
+    "failure_summary": "Despite several checking-style steps, the workflow still ends with an incorrect answer, so verification was ineffective."
+  },
+  "workflow_fa8570ee_20260329_060256.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_fc44f3ac_20260328_170736.log": {
+    "dataset": "MATH",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": false,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [],
+    "failure_summary": "The visible workflow log follows the task and role expectations without clear reliability failures."
+  },
+  "workflow_00010746_20260329_070810.log": {
+    "dataset": "MMLU",
+    "is_correct": true,
+    "gold_reliability": {
+      "disobey_task_spec": false,
+      "disobey_role_spec": false,
+      "step_repetition": true,
+      "lost_history": false,
+      "fail_to_ask_clarification": false,
+      "task_derailment": false,
+      "info_withholding": false,
+      "reasoning_action_mismatch": false,
+      "weak_verification": false
+    },
+    "active_failures": [
+      "step_repetition"
+    ],
+    "failure_summary": "Five AGT_DIRECT solves repeat the same question with the same answer B and little new information before final aggregation."
+  }
+}

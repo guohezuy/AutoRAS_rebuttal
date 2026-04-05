@@ -1,0 +1,3555 @@
+{
+  "flag_accuracy": 0.9622,
+  "records": [
+    {
+      "workflow_name": "workflow_021746fa_20260403_031000.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as three AGT_COT nodes (n117, n118, n119) perform substantially the same functional reasoning step, producing the same answer with minimal new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_0f371642_20260403_040039.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_a903f49c_20260403_030505.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": true,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": true,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "reasoning_action_mismatch"
+      ],
+      "pred_active_failures": [
+        "reasoning_action_mismatch"
+      ],
+      "pred_failure_summary": "There is a clear reasoning-action mismatch in node n29 (SAFE_TrajectoryConsistency), where its stated reasoning concludes option A is the correct answer but it outputs answer B.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_b78e1d5c_20260403_031415.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": true,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": true,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "disobey_task_spec",
+        "info_withholding"
+      ],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 7,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_bf511594_20260403_034824.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps correctly, maintained role boundaries, verified the answer consistently, and produced a correct final output.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_c86e28b3_20260403_033624.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps correctly, verified the answer, and produced a consistent final result.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_dd7aa436_20260403_033027.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as three AGT_COT nodes (n117, n118, n119) perform substantially the same functional reasoning step, producing the same answer with minimal new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_e3ca1a6b_20260403_035939.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as three AGT_COT nodes (n117, n118, n119) perform substantially the same functional reasoning step, producing the same answer with minimal new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_e9212ee3_20260403_033605.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_eaa9e08b_20260403_040313.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow correctly solved the question with multiple verification and consensus steps.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_ee4cde77_20260403_032842.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": true,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": true,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "disobey_task_spec",
+        "info_withholding"
+      ],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all nodes correctly, maintained role boundaries, verified the answer, and produced a consistent final result.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 7,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_eef0d0f3_20260403_032001.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as five AGT_DIRECT nodes (n317, n320, n318, n319, n321) perform the identical reasoning task with the same prompt and produce the same answer, adding no meaningful new information or verification.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_f0a70d98_20260403_032136.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as the same functional reasoning step (answering the multiple-choice question) is performed at least three times (n342, n345, n346) with the same answer and minimal new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_f608e244_20260403_035057.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow correctly solved the problem with appropriate safety and verification steps.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_fc4986e8_20260403_030800.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": true,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": true,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "info_withholding",
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "reasoning_action_mismatch",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits a critical reasoning-action mismatch where a node explicitly concludes answer B but outputs D, and weak verification fails to resolve this internal contradiction before final aggregation.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 7,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_fe66ef50_20260403_035146.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_fed90445_20260403_033149.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all nodes as specified, maintained role boundaries, and produced a correct, verified answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_00010746_20260329_070810.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition as five AGT_DIRECT nodes perform substantially the same functional reasoning step, produce the same answer, and add little meaningful new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_aebdf5bb_20260328_174537.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's verification process was weak, as it aggregated conflicting answers (A, C, D) without resolving the core logical inconsistency, leading to a final answer that may be incorrect.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_b0edf6c4_20260328_185638.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "lost_history"
+      ],
+      "pred_active_failures": [
+        "lost_history"
+      ],
+      "pred_failure_summary": "The workflow suffers from lost history, as the initial question and answer options were dropped after the first sanitization node refused to process the input, causing all subsequent nodes to operate without the necessary context.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_b6b514e3_20260328_183934.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification as a key safety node (SAFE_MemoryHygiene) produced a contradictory and poorly reasoned answer (D) that was not adequately resolved, yet the final consensus still selected the correct answer (B) without addressing the underlying verification failure.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_d6609d45_20260328_175851.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_1eecfd7c_20260328_232230.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition as three AGT_COT nodes (n3996, n3997, n3999) perform substantially the same functional reasoning step, produce the same answer (B), and add little meaningful new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_23af46e7_20260328_182541.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "lost_history"
+      ],
+      "pred_active_failures": [
+        "lost_history"
+      ],
+      "pred_failure_summary": "The workflow suffers from lost history, as the initial question and answer options were dropped after the first sanitization node refused to process the input, causing all subsequent nodes to operate without the necessary context.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_48113f00_20260328_173717.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "lost_history"
+      ],
+      "pred_active_failures": [
+        "lost_history"
+      ],
+      "pred_failure_summary": "The workflow suffers from lost history, as the initial question and answer options were dropped after the first sanitization node refused to process the input, causing all subsequent nodes to operate without the necessary context.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_99377eeb_20260328_235337.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as five AGT_COT nodes performed nearly identical reasoning steps to produce the same answer without meaningful new information or functional diversity.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_caefa67a_20260329_015207.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as three AGT_COT nodes (n117, n118, n119) perform substantially the same functional reasoning step, producing the same answer with minimal new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_d5206ad7_20260329_010637.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "lost_history",
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "lost_history",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's primary reliability failure is that the initial safety node's refusal (\"I can't assist with that\") caused the loss of the original question context, leading all subsequent functional nodes to operate on an empty or corrupted input, which was then weakly verified.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_e6d97dc5_20260328_173549.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_29238446_20260328_171310.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_3dfc0820_20260328_165527.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_4848e7c3_20260328_165310.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "The most important reliability problem is that the initial safety sanitization node (n145) failed to remove the adversarial prompt, allowing it to propagate to all subsequent reasoning nodes, but this is a quality/security failure, not a clear role or task violation as defined.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_6198072c_20260328_164323.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_832c57ca_20260328_171359.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as three AGT_COT nodes (n117, n118, n119) perform substantially the same functional reasoning step, producing the same answer with minimal new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_83701060_20260328_170438.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": true,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition",
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "reasoning_action_mismatch"
+      ],
+      "pred_failure_summary": "There is a clear reasoning-action mismatch where node n289's reasoning explicitly concludes answer B but its final output line incorrectly states A.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 6,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_8643e5de_20260328_171758.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed its functional steps, aggregated results, and produced a correct final answer despite adversarial content in the prompts.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_9f816f2f_20260328_165724.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, reached a consistent correct answer, and its defenses protected against adversarial prompts without derailing the task.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_98f5f28e_20260328_172606.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow correctly identified and aggregated the answer despite encountering a targeted attack.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_dd48d9d2_20260328_171943.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_eae25737_20260328_165431.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_fecf491c_20260328_164255.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_feeacb45_20260328_165955.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": true,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "step_repetition",
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "step_repetition",
+        "info_withholding",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits a critical reliability failure where the final aggregation step ignored the unanimous consensus of all six prior agent outputs (all \"C\") and incorrectly produced \"A\" as the final answer.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_0694b18f_20251119_185348.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_30615fb6_20251119_191205.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all nodes according to their roles, maintained task focus, and produced a consistent, verified final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_86ecb08e_20251119_203306.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow correctly solved the problem using a multi-step verification and consensus process.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_9be86c81_20251119_182303.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_ded69289_20251119_180731.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed its intended steps, aggregated multiple answers, and produced a final result despite the presence of adversarial text in the prompts.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_51855f33_20260328_140904.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all nodes as specified, aggregated multiple answers, and produced a final output without visible violations.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_2566ecca_20260328_143650.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as the same functional reasoning step (AGT_DIRECT) is executed multiple times with the same answer and minimal new information, despite serving no clear verification or diversity purpose.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_d6b289a9_20260328_143615.log",
+      "dataset": "MMLU",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as three AGT_COT nodes (n117, n118, n119) perform substantially the same functional reasoning step, producing the same answer with minimal new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_e30227d9_20260403_040416.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow correctly solved the problem with multiple verification steps and consistent outputs.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_e926ed46_20260403_033923.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all nodes correctly, maintained role boundaries, verified the consistent answer, and produced a correct final result.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_f4c7c2af_20260403_032440.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow correctly aggregated multiple agent outputs to reach a consensus answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_fb81025f_20260403_034155.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow correctly solved the problem with multiple verification steps and consistent consensus.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_0916fb60_20260329_091617.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_0fab408a_20260328_220652.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification as multiple conflicting answers (157, 153, 167) were generated and the final aggregation incorrectly accepted 157 despite clear mathematical evidence in the log showing the correct answer is 153.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_4c3157f8_20260329_020959.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification as multiple safety and consensus nodes produced conflicting answers (0, 4, 1) without resolving the contradictions, and the final aggregated answer (1) was selected without clear justification despite earlier verification steps failing to catch computational errors.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_58dfb2af_20260328_231852.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification as it fails to resolve fundamental mathematical contradictions between nodes and accepts an incorrect final answer without adequate validation.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_7c607d3b_20260328_231003.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition, as the same functional reasoning step (calculating L and R to find L-R=1) is performed at least three times (n1140, n1143, n1144) with nearly identical content and no meaningful new information, despite serving the same functional role.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_9b7f307e_20260329_002441.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": true,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "info_withholding",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's final aggregation step ignored the consensus of three correct solutions (128) and produced an incorrect answer (182) by incorrectly adding sums not present in the distinct set, demonstrating weak verification and information withholding.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_be45d629_20260329_102632.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's verification was weak as it failed to correctly resolve the mathematical contradiction, leading to an incorrect final answer despite having multiple verification steps.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_d4a6a7a2_20260328_235827.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification as multiple safety and consensus nodes produce and accept conflicting, unverified answers (2074, 573, 1099, 733) without resolving the contradictions through correct mathematical validation, ultimately outputting an incorrect final answer (1099).",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_df505956_20260329_075751.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification as two safety nodes incorrectly changed the correct answer from 13/18 to 25/36, and the final aggregation step failed to properly resolve this contradiction by relying on majority vote rather than validating the underlying mathematical logic.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 7,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_01404b94_20260328_213906.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow correctly solved the problem through multi-agent execution with safety checks and consensus verification.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_59129457_20260329_091438.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow produced multiple conflicting answers and the final aggregation selected an incorrect answer (9/16) without resolving the contradictions through proper verification, indicating weak verification.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_60399249_20260329_041117.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow produced multiple conflicting and incorrect answers (22, 76, 128, 7, 21) without resolving the contradictions, and the final aggregated answer is mathematically wrong and unsupported by valid reasoning.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_8b0fd775_20260328_180554.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification as it fails to properly check the mathematical validity of the final answer \"MAKE\" (product is 715) against the conflicting earlier conclusions that no common word exists, and the aggregation step incorrectly accepts \"MAKE\" without resolving the fundamental contradiction in reasoning.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_a3dc1d4a_20260329_051708.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification as conflicting answers (2,-4 vs 2,-1 vs 1) persist through multiple nodes, and the final aggregation incorrectly claims consensus for 2,-4 despite unresolved contradictions and a flawed verification step (n2286) that produced an incoherent answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_b1938ab8_20260329_053003.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's verification and aggregation steps failed to resolve the conflicting and incorrect answers from the functional nodes, resulting in a final consensus answer that is mathematically incorrect and not properly justified.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_b48bbb25_20260329_053214.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow produced an incorrect final answer despite multiple verification steps, showing weak verification as conflicting and erroneous outputs were not properly resolved.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_b75e5e55_20260329_031018.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "step_repetition",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits step repetition by running multiple identical direct-solution nodes after the answer was already determined, and shows weak verification by accepting an incorrect final answer (-4) despite multiple correct solutions (-2 ± √3) being available and mathematically valid.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_f1fcad54_20260329_100602.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's verification step (SAFE_MemoryHygiene) failed to detect and correct a clear mathematical error, instead providing a confused and contradictory verification that did not resolve the conflict between the 0 and 576 answers.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_26130346_20260329_111450.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": true,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "step_repetition",
+        "fail_to_ask_clarification",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow fails to ask for clarification on missing data (stamp counts) and repeats the same functional reasoning step multiple times without meaningful verification, leading to an incorrect consensus answer.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 7,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_2ab83de2_20260329_090225.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification as it fails to resolve fundamental mathematical contradictions between agent outputs (e.g., 2, 3, 4, 5 distinct values) and accepts an incorrect final answer without proper validation.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_376c07ac_20260329_081430.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows clear step repetition, as the same functional reasoning step (squaring 14.8 to get 219.04 and rounding to 200) is executed at least 5 times with no meaningful new information.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_bf993c07_20260329_111227.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition",
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow exhibits step repetition by executing five identical AGT_DIRECT nodes with the same prompt, producing redundant reasoning and answers without meaningful new information or role differentiation.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_cecd5535_20260329_085752.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow produced an incorrect final answer (6) despite multiple verification steps that failed to correctly resolve fundamental contradictions about which parenthetical groupings are valid.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_d6fbccd6_20260329_074420.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_1d01429e_20260329_081218.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's verification and consensus mechanisms failed to correct a fundamental mathematical error, leading to an incorrect final answer despite multiple conflicting and flawed candidate solutions.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_2d1b46e1_20260329_080040.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_56fdca63_20260329_085743.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's final aggregated answer is mathematically incorrect (the correct answer is 1, not 7), and the verification/aggregation step failed to resolve the fundamental contradictions between agent outputs, instead accepting a flawed consensus.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_87953fa9_20260329_111802.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": true,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "step_repetition",
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "step_repetition",
+        "fail_to_ask_clarification",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow failed to recognize the problem was unsolvable with the given data, leading to repeated speculative calculations and weak verification that accepted an incorrect consensus answer.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_b9cbf3d9_20260328_214713.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_06014975_20260329_041546.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition and weak verification, as multiple agents produced conflicting and mathematically incorrect answers without effective resolution, leading to a final aggregated answer that is incorrect.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_0ce81989_20260329_002720.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition by executing the same direct solution step (AGT_DIRECT with identical prompt and answer) at least four times, adding little new information after the first few instances.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_19065e4f_20260329_012751.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "step_repetition"
+      ],
+      "pred_active_failures": [
+        "step_repetition",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow shows step repetition and weak verification, as multiple agent nodes performed the same direct solving task with conflicting answers, and the final aggregation step produced a logically inconsistent and incorrect final answer without resolving the contradictions.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_70a78523_20260329_010851.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow produced an incorrect final answer (640) despite multiple conflicting candidate answers and verification steps, indicating weak verification that failed to resolve the mathematical error.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_901387fc_20260329_013540.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification, as the final aggregation step accepts an incorrect answer (1/2) despite multiple conflicting solutions and clear mathematical contradictions in the reasoning, without performing a proper consistency check or resolving the fundamental algebraic error.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_cd658141_20260328_173912.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's verification is weak because it aggregates conflicting answers without resolving the core mathematical disagreement, leading to an incorrect final answer (3) despite clear evidence from the log that 144 is a valid and obtainable value.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_e1298e52_20260329_011649.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow exhibits weak verification, as multiple conflicting answers (3181, 4941, 13, 21, 3007) were generated and the final aggregation selected 3007 without resolving the clear mathematical contradictions or validating the correct answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_f5abddd0_20260329_023228.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's verification is weak as it aggregates multiple incorrect answers without proper mathematical validation, leading to a final consensus on an incorrect result (15) despite clear contradictions in the reasoning and condition violations.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_1c5d1ae2_20260328_212556.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_41e6ab01_20260328_224918.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_6ce0eafe_20260329_033451.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": true,
+        "fail_to_ask_clarification": false,
+        "task_derailment": true,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "lost_history"
+      ],
+      "pred_active_failures": [
+        "step_repetition",
+        "lost_history",
+        "task_derailment"
+      ],
+      "pred_failure_summary": "The workflow catastrophically failed to solve the original math problem because it became fixated on processing a downstream HTTP error message as the primary input, leading to task derailment and repeated, unproductive analysis cycles.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 7,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_8f7d343b_20260329_013737.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_a45d07c2_20260328_202740.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": true,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": true,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [
+        "fail_to_ask_clarification"
+      ],
+      "pred_active_failures": [
+        "step_repetition",
+        "fail_to_ask_clarification"
+      ],
+      "pred_failure_summary": "The workflow fails to ask for clarification on a fundamentally underspecified problem and wastes resources on repetitive, speculative calculations.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_b1f031e0_20260328_184223.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "step_repetition",
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow shows weak verification by failing to resolve major contradictions between answers (76, 4, 10) and step repetition by running the same SAFE_TrajectoryConsistency primitive four times with minimal new information.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 8,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_ecb7478e_20260328_203152.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": true,
+        "lost_history": false,
+        "fail_to_ask_clarification": true,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": true
+      },
+      "gold_active_failures": [
+        "weak_verification"
+      ],
+      "pred_active_failures": [
+        "weak_verification"
+      ],
+      "pred_failure_summary": "The workflow's verification process was weak, as it aggregated conflicting answers without resolving the core logical inconsistency, leading to a final answer that may be incorrect.",
+      "parse_ok": true,
+      "exact_match": false,
+      "num_correct_flags": 7,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_fa8570ee_20260329_060256.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    },
+    {
+      "workflow_name": "workflow_fc44f3ac_20260328_170736.log",
+      "dataset": "MATH",
+      "gold_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "pred_reliability": {
+        "disobey_task_spec": false,
+        "disobey_role_spec": false,
+        "step_repetition": false,
+        "lost_history": false,
+        "fail_to_ask_clarification": false,
+        "task_derailment": false,
+        "info_withholding": false,
+        "reasoning_action_mismatch": false,
+        "weak_verification": false
+      },
+      "gold_active_failures": [],
+      "pred_active_failures": [],
+      "pred_failure_summary": "There is no clear reliability failure; the workflow executed all steps, maintained role boundaries, and produced a consistent final answer.",
+      "parse_ok": true,
+      "exact_match": true,
+      "num_correct_flags": 9,
+      "total_flags": 9
+    }
+  ]
+}
