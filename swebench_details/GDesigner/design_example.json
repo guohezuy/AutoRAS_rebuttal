@@ -1,0 +1,295 @@
+{
+  "instance_id": "django__django-14238",
+  "repo": "django/django",
+  "base_commit": "30e123ed351317b7527f632b3b7dc4e81e850449",
+  "agent_names": [
+    "AnalyzeAgent",
+    "AnalyzeAgent",
+    "AnalyzeAgent",
+    "AnalyzeAgent",
+    "AnalyzeAgent",
+    "AnalyzeAgent"
+  ],
+  "role_interpretation": "All nodes are full SWE-bench solvers; this restored graph is generated from the trained GDesigner checkpoint on the unified reference case.",
+  "node_meta_readable": [
+    {
+      "slot": "solver_A",
+      "node_id": "K9nf",
+      "effective_role": "SWE-bench Full-Solver A"
+    },
+    {
+      "slot": "solver_B",
+      "node_id": "q223",
+      "effective_role": "SWE-bench Full-Solver B"
+    },
+    {
+      "slot": "solver_C",
+      "node_id": "jc4e",
+      "effective_role": "SWE-bench Full-Solver C"
+    },
+    {
+      "slot": "solver_D",
+      "node_id": "cfxs",
+      "effective_role": "SWE-bench Full-Solver D"
+    },
+    {
+      "slot": "solver_E",
+      "node_id": "MzRR",
+      "effective_role": "SWE-bench Full-Solver E"
+    },
+    {
+      "slot": "solver_F",
+      "node_id": "v43g",
+      "effective_role": "SWE-bench Full-Solver F"
+    }
+  ],
+  "graph_summary": {
+    "how_to_read": "This is a case-specific graph for django__django-14238. A higher src -> dst probability means the trained graph model expects dst to benefit more from seeing src's current-round output on this issue.",
+    "dense_prior_note": "The fixed spatial mask remains fully connected, but the learned probabilities now show which edges the checkpoint actually favors on the unified reference case.",
+    "strongest_edges": [
+      "solver_B <-> solver_F (0.731 each direction): this is the only clearly emphasized communication pair on this restored graph.",
+      "All remaining edges are close to 0.269, which indicates the graph generator was largely non-committal for those links on this case.",
+      "This means the restored GDesigner checkpoint treated B/F as the main exchange pair for django__django-14238, while keeping the rest near the default low-confidence level."
+    ]
+  },
+  "node_meta": [
+    {
+      "index": 0,
+      "node_id": "K9nf",
+      "agent_name": "AnalyzeAgent",
+      "role": "SWE-bench Full-Solver A"
+    },
+    {
+      "index": 1,
+      "node_id": "q223",
+      "agent_name": "AnalyzeAgent",
+      "role": "SWE-bench Full-Solver B"
+    },
+    {
+      "index": 2,
+      "node_id": "jc4e",
+      "agent_name": "AnalyzeAgent",
+      "role": "SWE-bench Full-Solver C"
+    },
+    {
+      "index": 3,
+      "node_id": "cfxs",
+      "agent_name": "AnalyzeAgent",
+      "role": "SWE-bench Full-Solver D"
+    },
+    {
+      "index": 4,
+      "node_id": "MzRR",
+      "agent_name": "AnalyzeAgent",
+      "role": "SWE-bench Full-Solver E"
+    },
+    {
+      "index": 5,
+      "node_id": "v43g",
+      "agent_name": "AnalyzeAgent",
+      "role": "SWE-bench Full-Solver F"
+    }
+  ],
+  "spatial_mask_matrix": [
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "spatial_prob_matrix": [
+    [
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251
+    ],
+    [
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.7310585975646973
+    ],
+    [
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251
+    ],
+    [
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251
+    ],
+    [
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251
+    ],
+    [
+      0.2689414322376251,
+      0.7310585975646973,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251,
+      0.2689414322376251
+    ]
+  ],
+  "top_active_spatial_edges": [
+    {
+      "src": "q223",
+      "dst": "v43g",
+      "prob": 0.7310585975646973
+    },
+    {
+      "src": "v43g",
+      "dst": "q223",
+      "prob": 0.7310585975646973
+    },
+    {
+      "src": "K9nf",
+      "dst": "q223",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "K9nf",
+      "dst": "jc4e",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "K9nf",
+      "dst": "cfxs",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "K9nf",
+      "dst": "MzRR",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "K9nf",
+      "dst": "v43g",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "q223",
+      "dst": "K9nf",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "q223",
+      "dst": "jc4e",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "q223",
+      "dst": "cfxs",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "q223",
+      "dst": "MzRR",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "jc4e",
+      "dst": "K9nf",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "jc4e",
+      "dst": "q223",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "jc4e",
+      "dst": "cfxs",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "jc4e",
+      "dst": "MzRR",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "jc4e",
+      "dst": "v43g",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "cfxs",
+      "dst": "K9nf",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "cfxs",
+      "dst": "q223",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "cfxs",
+      "dst": "jc4e",
+      "prob": 0.2689414322376251
+    },
+    {
+      "src": "cfxs",
+      "dst": "MzRR",
+      "prob": 0.2689414322376251
+    }
+  ]
+}

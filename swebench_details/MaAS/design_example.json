@@ -1,0 +1,27 @@
+{
+  "instance_id": "django__django-14238",
+  "repo": "django/django",
+  "base_commit": "30e123ed351317b7527f632b3b7dc4e81e850449",
+  "design_mode": "common_reference_case",
+  "selected_names_layers": [
+    [
+      "Generate",
+      "ScEnsemble",
+      "SelfRefine"
+    ],
+    [
+      "ScEnsemble",
+      "GenerateCoT"
+    ],
+    [
+      "Generate",
+      "EarlyStop"
+    ]
+  ],
+  "log_probs": [
+    -5.432244300842285,
+    -3.6362314224243164,
+    -3.225194215774536
+  ],
+  "note": "This file is the common-case design example for MaAS. The operator layout is preserved, but the reference case is unified to django__django-14238."
+}

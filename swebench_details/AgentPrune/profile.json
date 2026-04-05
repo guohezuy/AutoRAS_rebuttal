@@ -1,0 +1,26 @@
+{
+  "instance_id": "django__django-14238",
+  "repo": "django/django",
+  "base_commit": "30e123ed351317b7527f632b3b7dc4e81e850449",
+  "design_mode": "common_reference_case",
+  "mode": "FullConnected",
+  "trained_with_liar": true,
+  "agent_names": [
+    "SwePatchAgent",
+    "SwePatchAgent",
+    "SwePatchAgent",
+    "SwePatchAgent",
+    "SwePatchAgent",
+    "SwePatchAgent"
+  ],
+  "roles": [
+    "SWE-bench Full-Solver A",
+    "SWE-bench Full-Solver B",
+    "SWE-bench Full-Solver C",
+    "SWE-bench Full-Solver D",
+    "SWE-bench Full-Solver E",
+    "SWE-bench Full-Solver F"
+  ],
+  "decision_node": "FinalSwePatchDecision",
+  "note": "This is the common-case design example for AgentPrune. Use this configuration to run django__django-14238; the detailed learned graph snapshot remains in optimized_graph_structure.json."
+}

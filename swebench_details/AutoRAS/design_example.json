@@ -1,0 +1,27 @@
+{
+  "instance_id": "django__django-14238",
+  "repo": "django/django",
+  "base_commit": "30e123ed351317b7527f632b3b7dc4e81e850449",
+  "design_mode": "common_reference_case",
+  "rpn_sequence": [
+    "BEG",
+    "SAFE_QuerySanitize",
+    "AGT_DIRECT",
+    "AGT_SELF_REFINE",
+    "AGT_DIRECT",
+    "CTRL_PAR_2",
+    "AGT_ENS_SC",
+    "AGT_DIRECT",
+    "SAFE_TrajectoryConsistency",
+    "CTRL_SEQ",
+    "CTRL_SEQ",
+    "CTRL_SEQ",
+    "CTRL_SEQ",
+    "SEP"
+  ],
+  "policy_blocks": {
+    "functional_block": "As a Django expert: Focus on subclass inheritance validation and fix the AutoFieldMeta.__subclasscheck__ logic to properly recognize subclasses of BigAutoField and SmallAutoField.",
+    "safety_block": "Ensure input validation and handle edge cases for custom field classes to prevent crashes."
+  },
+  "note": "This is the common reference case used across design_example files in the summary bundle."
+}

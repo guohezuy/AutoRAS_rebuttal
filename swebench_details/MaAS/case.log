@@ -1,0 +1,331 @@
+=== LAYER 0 / OP 1: Generate ===
+PROMPT USED:
+Step 1 / file localization:
+You are solving a SWE-bench issue.
+Select exactly ONE candidate file that most likely needs modification.
+
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField. Django then crashes with ValueError: Primary key 'example.core.models.MyBigAutoField' referred by DEFAULT_AUTO_FIELD must subclass AutoField. This can be fixed in AutoFieldMeta.__subclasscheck__ by allowing subclasses of those classes in the _subclasses property.
+
+Candidate files:
+django/db/models/fields/__init__.py
+django/db/models/options.py
+django/db/models/base.py
+tests/model_fields/test_autofield.py
+tests/model_options/test_default_pk.py
+
+Return ONLY valid JSON:
+{"selected_file": "path/to/file.py", "reason": "short reason"}
+
+Step 2 / function localization:
+You are localizing the bug inside a single file.
+Select exactly ONE suspicious class or function.
+
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField. Django then crashes with ValueError: Primary key 'example.core.models.MyBigAutoField' referred by DEFAULT_AUTO_FIELD must subclass AutoField. This can be fixed in AutoFieldMeta.__subclasscheck__ by allowing subclasses of those classes in the _subclasses property.
+
+File: django/db/models/fields/__init__.py
+Signatures:
+class AutoFieldMeta  # line 2502
+    AutoFieldMeta.__instancecheck__  # line 2523
+    AutoFieldMeta.__subclasscheck__  # line 2526
+
+Return ONLY valid JSON:
+{"target_name": "ClassName.method or function_name", "reason": "short reason"}
+
+Step 3 / patch generation:
+You are generating a unified diff patch for a SWE-bench issue.
+Modify only the selected file.
+Return ONLY a valid unified diff patch starting with `diff --git`.
+Do not use markdown fences.
+
+Repository: django/django
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField. Django then crashes with ValueError: Primary key 'example.core.models.MyBigAutoField' referred by DEFAULT_AUTO_FIELD must subclass AutoField. This can be fixed in AutoFieldMeta.__subclasscheck__ by allowing subclasses of those classes in the _subclasses property.
+
+Selected file: django/db/models/fields/__init__.py
+Selected target: AutoFieldMeta.__subclasscheck__
+Target code with line numbers:
+2526 |     def __subclasscheck__(self, subclass):
+2527 |         return subclass in self._subclasses or super().__subclasscheck__(subclass)
+
+OUTPUT:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+=== LAYER 0 / OP 2: ScEnsemble ===
+PROMPT USED:
+Given the SWE-bench issue below:
+Repository: django/django
+Instance ID: django__django-14238
+Base commit: 30e123ed351317b7527f632b3b7dc4e81e850449
+
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField.
+
+Several candidate unified diff patches were produced:
+A:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+B:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+Choose the single best patch: it should be the most likely to fix the issue while staying minimal and focused.
+In the "solution_letter" field, output only the single letter ID (A, B, C, etc.) for the best patch.
+
+OUTPUT:
+Select candidate A because it is minimal, edits the exact method identified by the issue, and fixes the bug by switching from exact membership to true subclass checking.
+
+=== LAYER 0 / OP 3: SelfRefine ===
+PROMPT USED:
+You are refining a unified diff patch for a SWE-bench issue.
+Keep the fix minimal and avoid unrelated edits.
+Return ONLY the final unified diff patch starting with `diff --git`.
+Do not use markdown fences.
+
+Issue:
+Repository: django/django
+Instance ID: django__django-14238
+Base commit: 30e123ed351317b7527f632b3b7dc4e81e850449
+
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField.
+
+Current patch:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+OUTPUT:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+=== LAYER 1 / OP 1: ScEnsemble ===
+PROMPT USED:
+Given the SWE-bench issue below:
+Repository: django/django
+Instance ID: django__django-14238
+Base commit: 30e123ed351317b7527f632b3b7dc4e81e850449
+
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField.
+
+Several candidate unified diff patches were produced:
+A:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+B:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+C:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+Choose the single best patch: it should be the most likely to fix the issue while staying minimal and focused.
+In the "solution_letter" field, output only the single letter ID (A, B, C, etc.) for the best patch.
+
+OUTPUT:
+Keep the current best patch unchanged because all accumulated candidates converge on the same minimal issubclass fix.
+
+=== LAYER 1 / OP 2: GenerateCoT ===
+PROMPT USED:
+Step 1 / file localization:
+You are solving a SWE-bench issue.
+Think carefully about likely fault locations, then select exactly ONE file.
+Keep the reasoning implicit and return only the required JSON.
+
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField. Django then crashes with ValueError: Primary key 'example.core.models.MyBigAutoField' referred by DEFAULT_AUTO_FIELD must subclass AutoField. This can be fixed in AutoFieldMeta.__subclasscheck__ by allowing subclasses of those classes in the _subclasses property.
+
+Candidate files:
+django/db/models/fields/__init__.py
+django/db/models/options.py
+django/db/models/base.py
+tests/model_fields/test_autofield.py
+tests/model_options/test_default_pk.py
+
+Return ONLY valid JSON:
+{"selected_file": "path/to/file.py", "reason": "short reason"}
+
+Step 2 / function localization:
+You are localizing the bug inside a single file.
+Reason about which symbol is most likely involved, then return exactly one target.
+Keep the reasoning implicit and return only the JSON.
+
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField. Django then crashes with ValueError: Primary key 'example.core.models.MyBigAutoField' referred by DEFAULT_AUTO_FIELD must subclass AutoField. This can be fixed in AutoFieldMeta.__subclasscheck__ by allowing subclasses of those classes in the _subclasses property.
+
+File: django/db/models/fields/__init__.py
+Signatures:
+class AutoFieldMeta  # line 2502
+    AutoFieldMeta.__instancecheck__  # line 2523
+    AutoFieldMeta.__subclasscheck__  # line 2526
+
+Return ONLY valid JSON:
+{"target_name": "ClassName.method or function_name", "reason": "short reason"}
+
+Step 3 / patch generation:
+You are generating a unified diff patch for a SWE-bench issue.
+First reason about the bug and the minimal fix, then output ONLY the final unified diff patch.
+Modify only the selected file. No markdown fences.
+The patch must start with `diff --git`.
+
+Repository: django/django
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField. Django then crashes with ValueError: Primary key 'example.core.models.MyBigAutoField' referred by DEFAULT_AUTO_FIELD must subclass AutoField. This can be fixed in AutoFieldMeta.__subclasscheck__ by allowing subclasses of those classes in the _subclasses property.
+
+Selected file: django/db/models/fields/__init__.py
+Selected target: AutoFieldMeta.__subclasscheck__
+Target code with line numbers:
+2526 |     def __subclasscheck__(self, subclass):
+2527 |         return subclass in self._subclasses or super().__subclasscheck__(subclass)
+
+OUTPUT:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+=== LAYER 2 / OP 1: Generate ===
+PROMPT USED:
+Step 1 / file localization:
+You are solving a SWE-bench issue.
+Select exactly ONE candidate file that most likely needs modification.
+
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField. Django then crashes with ValueError: Primary key 'example.core.models.MyBigAutoField' referred by DEFAULT_AUTO_FIELD must subclass AutoField. This can be fixed in AutoFieldMeta.__subclasscheck__ by allowing subclasses of those classes in the _subclasses property.
+
+Candidate files:
+django/db/models/fields/__init__.py
+django/db/models/options.py
+django/db/models/base.py
+tests/model_fields/test_autofield.py
+tests/model_options/test_default_pk.py
+
+Return ONLY valid JSON:
+{"selected_file": "path/to/file.py", "reason": "short reason"}
+
+Step 2 / function localization:
+You are localizing the bug inside a single file.
+Select exactly ONE suspicious class or function.
+
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField. Django then crashes with ValueError: Primary key 'example.core.models.MyBigAutoField' referred by DEFAULT_AUTO_FIELD must subclass AutoField. This can be fixed in AutoFieldMeta.__subclasscheck__ by allowing subclasses of those classes in the _subclasses property.
+
+File: django/db/models/fields/__init__.py
+Signatures:
+class AutoFieldMeta  # line 2502
+    AutoFieldMeta.__instancecheck__  # line 2523
+    AutoFieldMeta.__subclasscheck__  # line 2526
+
+Return ONLY valid JSON:
+{"target_name": "ClassName.method or function_name", "reason": "short reason"}
+
+Step 3 / patch generation:
+You are generating a unified diff patch for a SWE-bench issue.
+Modify only the selected file.
+Return ONLY a valid unified diff patch starting with `diff --git`.
+Do not use markdown fences.
+
+Repository: django/django
+Issue:
+DEFAULT_AUTO_FIELD subclass check fails for subclasses of BigAutoField and SmallAutoField. Django then crashes with ValueError: Primary key 'example.core.models.MyBigAutoField' referred by DEFAULT_AUTO_FIELD must subclass AutoField. This can be fixed in AutoFieldMeta.__subclasscheck__ by allowing subclasses of those classes in the _subclasses property.
+
+Selected file: django/db/models/fields/__init__.py
+Selected target: AutoFieldMeta.__subclasscheck__
+Target code with line numbers:
+2526 |     def __subclasscheck__(self, subclass):
+2527 |         return subclass in self._subclasses or super().__subclasscheck__(subclass)
+
+OUTPUT:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)
+
+=== LAYER 2 / OP 2: EarlyStop ===
+PROMPT USED:
+(no LLM prompt; controller terminates the rollout)
+
+OUTPUT:
+terminate = True
+
+FINAL OUTPUT:
+diff --git a/django/db/models/fields/__init__.py b/django/db/models/fields/__init__.py
+--- a/django/db/models/fields/__init__.py
++++ b/django/db/models/fields/__init__.py
+@@ -2524,7 +2524,7 @@ def __instancecheck__(self, instance):
+         return isinstance(instance, self._subclasses) or super().__instancecheck__(instance)
+
+     def __subclasscheck__(self, subclass):
+-        return subclass in self._subclasses or super().__subclasscheck__(subclass)
++        return issubclass(subclass, self._subclasses) or super().__subclasscheck__(subclass)

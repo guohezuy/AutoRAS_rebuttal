@@ -1,0 +1,382 @@
+{
+  "instance_id": "django__django-14238",
+  "repo": "django/django",
+  "base_commit": "30e123ed351317b7527f632b3b7dc4e81e850449",
+  "mode": "FullConnected",
+  "trained_with_liar": true,
+  "agent_names": [
+    "SwePatchAgent",
+    "SwePatchAgent",
+    "SwePatchAgent",
+    "SwePatchAgent",
+    "SwePatchAgent",
+    "SwePatchAgent"
+  ],
+  "role_interpretation": "All nodes are full SWE-bench solvers; this restored graph comes from the learned AgentPrune communication checkpoint on the unified reference case.",
+  "node_meta_readable": [
+    {
+      "slot": "solver_A",
+      "node_id": "442j",
+      "effective_role": "SWE-bench Full-Solver A"
+    },
+    {
+      "slot": "solver_B",
+      "node_id": "4YAw",
+      "effective_role": "SWE-bench Full-Solver B"
+    },
+    {
+      "slot": "solver_C",
+      "node_id": "63oq",
+      "effective_role": "SWE-bench Full-Solver C"
+    },
+    {
+      "slot": "solver_D",
+      "node_id": "8KCK",
+      "effective_role": "SWE-bench Full-Solver D"
+    },
+    {
+      "slot": "solver_E",
+      "node_id": "7f2n",
+      "effective_role": "SWE-bench Full-Solver E"
+    },
+    {
+      "slot": "solver_F",
+      "node_id": "33ee",
+      "effective_role": "SWE-bench Full-Solver F"
+    }
+  ],
+  "communication_summary": {
+    "how_to_read_spatial": "If src -> dst is active in spatial_masks_matrix, dst receives src's current-round proposal before producing its own patch.",
+    "how_to_read_temporal": "Temporal edges pass previous-round outputs forward. In this restored checkpoint the temporal graph is fully enabled.",
+    "strongest_current_round_edges": [
+      "solver_B -> solver_C (0.701): solver C is the strongest same-round consumer of solver B's proposal.",
+      "solver_B -> solver_D (0.669): solver D also heavily conditions on solver B.",
+      "solver_F -> solver_E (0.650): solver E frequently consumes solver F's patch before updating its own output.",
+      "solver_D -> solver_E (0.623): solver E is also a major target of solver D.",
+      "solver_E -> solver_A (0.618): solver A is often updated using solver E's patch signal.",
+      "solver_B -> solver_E (0.617): solver E is one of solver B's main aggregation targets.",
+      "solver_E -> solver_B (0.612): solver B and solver E form a strong feedback pair.",
+      "solver_D -> solver_B (0.607): solver B also receives strong same-round feedback from solver D."
+    ]
+  },
+  "node_meta": [
+    {
+      "index": 0,
+      "node_id": "442j",
+      "agent_name": "SwePatchAgent",
+      "role": "SWE-bench Full-Solver A"
+    },
+    {
+      "index": 1,
+      "node_id": "4YAw",
+      "agent_name": "SwePatchAgent",
+      "role": "SWE-bench Full-Solver B"
+    },
+    {
+      "index": 2,
+      "node_id": "63oq",
+      "agent_name": "SwePatchAgent",
+      "role": "SWE-bench Full-Solver C"
+    },
+    {
+      "index": 3,
+      "node_id": "8KCK",
+      "agent_name": "SwePatchAgent",
+      "role": "SWE-bench Full-Solver D"
+    },
+    {
+      "index": 4,
+      "node_id": "7f2n",
+      "agent_name": "SwePatchAgent",
+      "role": "SWE-bench Full-Solver E"
+    },
+    {
+      "index": 5,
+      "node_id": "33ee",
+      "agent_name": "SwePatchAgent",
+      "role": "SWE-bench Full-Solver F"
+    }
+  ],
+  "spatial_masks_matrix": [
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ]
+  ],
+  "temporal_masks_matrix": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "spatial_prob_matrix": [
+    [
+      0.5,
+      0.41672295331954956,
+      0.5342779755592346,
+      0.5925320386886597,
+      0.4811887741088867,
+      0.3668038249015808
+    ],
+    [
+      0.32387715578079224,
+      0.5,
+      0.7011919021606445,
+      0.6694918274879456,
+      0.6173629760742188,
+      0.434097558259964
+    ],
+    [
+      0.5545398592948914,
+      0.4178684949874878,
+      0.5,
+      0.49055710434913635,
+      0.4143746495246887,
+      0.34110045433044434
+    ],
+    [
+      0.3629854917526245,
+      0.607187807559967,
+      0.3600999712944031,
+      0.5,
+      0.6225643157958984,
+      0.5517842173576355
+    ],
+    [
+      0.6182565093040466,
+      0.6115152835845947,
+      0.573381781578064,
+      0.4974844753742218,
+      0.5,
+      0.33807992935180664
+    ],
+    [
+      0.5581477284431458,
+      0.4774608910083771,
+      0.3750067949295044,
+      0.5324291586875916,
+      0.649741530418396,
+      0.5
+    ]
+  ],
+  "temporal_prob_matrix": [
+    [
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812
+    ],
+    [
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812
+    ],
+    [
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812
+    ],
+    [
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812
+    ],
+    [
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812
+    ],
+    [
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812,
+      0.9999545812606812
+    ]
+  ],
+  "top_active_spatial_edges": [
+    {
+      "src": "4YAw",
+      "dst": "63oq",
+      "prob": 0.7011919021606445
+    },
+    {
+      "src": "4YAw",
+      "dst": "8KCK",
+      "prob": 0.6694918274879456
+    },
+    {
+      "src": "33ee",
+      "dst": "7f2n",
+      "prob": 0.649741530418396
+    },
+    {
+      "src": "8KCK",
+      "dst": "7f2n",
+      "prob": 0.6225643157958984
+    },
+    {
+      "src": "7f2n",
+      "dst": "442j",
+      "prob": 0.6182565093040466
+    },
+    {
+      "src": "4YAw",
+      "dst": "7f2n",
+      "prob": 0.6173629760742188
+    },
+    {
+      "src": "7f2n",
+      "dst": "4YAw",
+      "prob": 0.6115152835845947
+    },
+    {
+      "src": "8KCK",
+      "dst": "4YAw",
+      "prob": 0.607187807559967
+    },
+    {
+      "src": "442j",
+      "dst": "8KCK",
+      "prob": 0.5925320386886597
+    },
+    {
+      "src": "7f2n",
+      "dst": "63oq",
+      "prob": 0.573381781578064
+    },
+    {
+      "src": "33ee",
+      "dst": "442j",
+      "prob": 0.5581477284431458
+    },
+    {
+      "src": "63oq",
+      "dst": "442j",
+      "prob": 0.5545398592948914
+    },
+    {
+      "src": "8KCK",
+      "dst": "33ee",
+      "prob": 0.5517842173576355
+    },
+    {
+      "src": "442j",
+      "dst": "63oq",
+      "prob": 0.5342779755592346
+    },
+    {
+      "src": "33ee",
+      "dst": "8KCK",
+      "prob": 0.5324291586875916
+    },
+    {
+      "src": "7f2n",
+      "dst": "8KCK",
+      "prob": 0.4974844753742218
+    }
+  ]
+}
