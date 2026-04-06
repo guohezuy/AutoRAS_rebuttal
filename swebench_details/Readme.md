@@ -40,6 +40,8 @@ Files:
 - `AgentPrune/design_example.json`
 - `GDesigner/design_example.json`
 
+**We also provide a visualized collection of all `design_example` artifacts in `overall_design_example.pdf`.**
+
 ### 2. Case Log
 
 This is a **worked example of solving the same common problem with that design**.
@@ -102,4 +104,3 @@ Although we initialize methods such as AFlow with a three-stage pipeline, the re
 - Implementation:
   - `GDesigner/swebench.py`
   - `GDesigner/profile.json`
-

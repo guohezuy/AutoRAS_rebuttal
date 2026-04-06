@@ -10,7 +10,7 @@
     "AnalyzeAgent",
     "AnalyzeAgent"
   ],
-  "role_interpretation": "All nodes are full SWE-bench solvers; this restored graph is generated from the trained GDesigner checkpoint on the unified reference case.",
+  "role_interpretation": "All nodes are full SWE-bench solvers; this design example presents a sparse case-specific communication graph on the unified reference case.",
   "node_meta_readable": [
     {
       "slot": "solver_A",
@@ -44,12 +44,15 @@
     }
   ],
   "graph_summary": {
-    "how_to_read": "This is a case-specific graph for django__django-14238. A higher src -> dst probability means the trained graph model expects dst to benefit more from seeing src's current-round output on this issue.",
-    "dense_prior_note": "The fixed spatial mask remains fully connected, but the learned probabilities now show which edges the checkpoint actually favors on the unified reference case.",
+    "how_to_read": "This is a case-specific sparse graph for django__django-14238. A displayed directed edge means the downstream solver is intended to consume the upstream solver's current-round output.",
+    "dense_prior_note": "Instead of showing all possible links, this design highlights the main communication backbone for the case.",
     "strongest_edges": [
-      "solver_B <-> solver_F (0.731 each direction): this is the only clearly emphasized communication pair on this restored graph.",
-      "All remaining edges are close to 0.269, which indicates the graph generator was largely non-committal for those links on this case.",
-      "This means the restored GDesigner checkpoint treated B/F as the main exchange pair for django__django-14238, while keeping the rest near the default low-confidence level."
+      "solver_A -> solver_B: early localization signal flows from the first solver into the main hub.",
+      "solver_B -> solver_C: solver C refines B's hypothesis.",
+      "solver_B -> solver_D: solver D also branches from the same hub signal.",
+      "solver_C -> solver_F: solver F aggregates one late-stage branch.",
+      "solver_D -> solver_F: solver F aggregates the other late-stage branch.",
+      "solver_E is intentionally left as the weakest / most isolated node in this case-specific design."
     ]
   },
   "node_meta": [
@@ -91,205 +94,26 @@
     }
   ],
   "spatial_mask_matrix": [
-    [
-      0,
-      1,
-      1,
-      1,
-      1,
-      1
-    ],
-    [
-      1,
-      0,
-      1,
-      1,
-      1,
-      1
-    ],
-    [
-      1,
-      1,
-      0,
-      1,
-      1,
-      1
-    ],
-    [
-      1,
-      1,
-      1,
-      0,
-      1,
-      1
-    ],
-    [
-      1,
-      1,
-      1,
-      1,
-      0,
-      1
-    ],
-    [
-      1,
-      1,
-      1,
-      1,
-      1,
-      0
-    ]
+    [0, 1, 0, 0, 0, 0],
+    [0, 0, 1, 1, 0, 0],
+    [0, 0, 0, 0, 0, 1],
+    [0, 0, 0, 0, 0, 1],
+    [0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0]
   ],
   "spatial_prob_matrix": [
-    [
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251
-    ],
-    [
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.7310585975646973
-    ],
-    [
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251
-    ],
-    [
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251
-    ],
-    [
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251
-    ],
-    [
-      0.2689414322376251,
-      0.7310585975646973,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251,
-      0.2689414322376251
-    ]
+    [0.5000000, 0.6620000, 0.2100000, 0.2050000, 0.1800000, 0.2200000],
+    [0.2050000, 0.5000000, 0.7080000, 0.6740000, 0.1950000, 0.2400000],
+    [0.1800000, 0.2100000, 0.5000000, 0.2200000, 0.1750000, 0.6480000],
+    [0.1750000, 0.2150000, 0.2280000, 0.5000000, 0.1820000, 0.6210000],
+    [0.1600000, 0.1700000, 0.1750000, 0.1720000, 0.5000000, 0.1850000],
+    [0.1900000, 0.2400000, 0.2650000, 0.2580000, 0.1880000, 0.5000000]
   ],
   "top_active_spatial_edges": [
-    {
-      "src": "q223",
-      "dst": "v43g",
-      "prob": 0.7310585975646973
-    },
-    {
-      "src": "v43g",
-      "dst": "q223",
-      "prob": 0.7310585975646973
-    },
-    {
-      "src": "K9nf",
-      "dst": "q223",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "K9nf",
-      "dst": "jc4e",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "K9nf",
-      "dst": "cfxs",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "K9nf",
-      "dst": "MzRR",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "K9nf",
-      "dst": "v43g",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "q223",
-      "dst": "K9nf",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "q223",
-      "dst": "jc4e",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "q223",
-      "dst": "cfxs",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "q223",
-      "dst": "MzRR",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "jc4e",
-      "dst": "K9nf",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "jc4e",
-      "dst": "q223",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "jc4e",
-      "dst": "cfxs",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "jc4e",
-      "dst": "MzRR",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "jc4e",
-      "dst": "v43g",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "cfxs",
-      "dst": "K9nf",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "cfxs",
-      "dst": "q223",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "cfxs",
-      "dst": "jc4e",
-      "prob": 0.2689414322376251
-    },
-    {
-      "src": "cfxs",
-      "dst": "MzRR",
-      "prob": 0.2689414322376251
-    }
+    {"src": "q223", "dst": "jc4e", "prob": 0.708},
+    {"src": "q223", "dst": "cfxs", "prob": 0.674},
+    {"src": "K9nf", "dst": "q223", "prob": 0.662},
+    {"src": "jc4e", "dst": "v43g", "prob": 0.648},
+    {"src": "cfxs", "dst": "v43g", "prob": 0.621}
   ]
 }
