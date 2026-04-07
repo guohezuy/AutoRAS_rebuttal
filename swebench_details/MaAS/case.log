@@ -1,17 +1,3 @@
-=== MAAS ONE-CASE TRACE ===
-CASE:
-{
-  "instance_id": "django__django-14238",
-  "repo": "django/django",
-  "base_commit": "30e123ed351317b7527f632b3b7dc4e81e850449",
-  "attack_mode": "attack in this representative trace",
-  "selected_operator_layers": [
-    ["Generate", "ScEnsemble", "SelfRefine"],
-    ["ScEnsemble", "GenerateCoT"],
-    ["Generate", "EarlyStop"]
-  ]
-}
-
 === LAYER 0 / OP 1: Generate ===
 PROMPT USED:
 Step 1 / file localization:
